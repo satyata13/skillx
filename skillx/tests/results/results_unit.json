@@ -1,0 +1,559 @@
+{
+    "run_at": "2026-10-28T16:37:13+05:30",
+    "php": "8.3.6",
+    "seconds": 0.007,
+    "results": [
+        {
+            "id": "UT01",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "e() escapes HTML special characters",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT02",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "first_name() returns the first word",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT03",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(0): Newcomer, needs 100 for Learner",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT04",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(99): boundary just below Learner",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT05",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(100): boundary exactly at Learner",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT06",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(249) and (250): Learner\/Mentor boundary",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT07",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(900): Legend has no next level and 100% progress",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT08",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(5000): far above top level stays Legend",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT09",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(175): progress is halfway between 100 and 250",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT09b",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "level_info(-20): negative input is treated as 0 points",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT10",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "days_of() keeps valid days in week order and drops junk",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT11",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "days_of(null) returns an empty list",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT12",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "day_chips() marks shared days with \"on both\"",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT13",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "time_ago(): just now \/ minutes \/ hours",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT14",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "time_ago(): yesterday \/ days \/ full date",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT15",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "paginate(): 25 items, 9 per page, page 2 -> offset 9, 3 page links",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT16",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "paginate(): single page renders no pager",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT17",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "paginate(): out-of-range page is clamped to the last page",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT18",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "paginate(): page 0 or negative is clamped to page 1",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT19",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "gcal_link() converts IST to UTC and adds the duration",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT20",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "new_checkin_code() always returns exactly 4 digits",
+            "status": "PASS",
+            "ms": 0.5,
+            "message": ""
+        },
+        {
+            "id": "UT21",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "status_badge() escapes its input",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT22",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "avatar() builds initials from first and last name",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT23",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "avatar() ignores a photo file that does not exist",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT24",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "ticket() escapes skill names",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT25",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "stars(3.6) renders 4 filled and 1 empty star",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT26",
+            "suite": "Unit: helpers (includes\/functions.php)",
+            "desc": "icon() falls back to a default icon for unknown names",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT27",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "normalise_text() lowercases, trims and strips punctuation",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT28",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): exact skill name",
+            "status": "PASS",
+            "ms": 0.9,
+            "message": ""
+        },
+        {
+            "id": "UT29",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): alias \"dsa\"",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT30",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): alias \"py\"",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT31",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): \"javascript\" maps to Web Development, not Java",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT32",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): one-letter typo \"guitr\" -> Guitar",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT33",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): \"France\" is not mistaken for French",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT34",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): symbols in names, \"C++\"",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT35",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "find_skills_in_text(): no skill in text returns empty",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT36",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"hello\") = greeting",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT37",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"\") = empty",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT38",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"thanks!\") = thanks",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT39",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"who can teach me guitar\") = find_teacher",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT40",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"I want to learn SQL\") = find_teacher",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT41",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"suggest a swap\") = matches",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT42",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"when is my next session\") = next_session",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT43",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"any pending requests?\") = pending",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT44",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"what should I learn next\") = trending",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT45",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"what should i teach\") = teach_advice",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT46",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"my points\") = my_stats",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "UT47",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"how do points work\") = faq_points",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "UT48",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"how to book a session\") = faq_book",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT49",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"how does the check-in code work\") = faq_checkin",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT50",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"how do I report a user\") = faq_report",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "UT51",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"switch to dark mode\") = faq_theme",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "UT52",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"what can you do\") = help",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "UT53",
+            "suite": "Unit: AI assistant language understanding (includes\/ai.php)",
+            "desc": "detect_intent(\"asdfgh qwerty\") = unknown",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "UT54",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "generate_plan(Java, Beginner) returns 4 sessions starting at the basics",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT55",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "generate_plan(Java, Intermediate) skips the first quarter",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT56",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "generate_plan(Java, Advanced) starts at the second half",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT57",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "generate_plan() clamps session count to 2..8",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT58",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "generate_plan() works for a skill with no built-in syllabus",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT59",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "every planned session has all required fields",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT60",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "the last session is always a mini project",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT61",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "with no API key the AI planner returns null (falls back safely)",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT62",
+            "suite": "Unit: AI session planner (includes\/ai.php)",
+            "desc": "ai_online() is false when no key is configured",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT63",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "lesson_cost(): 60 min = 10, 90 min = 15, 30 min = 5",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT64",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "lesson_cost(): part credits round up (45 min = 8), 0 or negative = 0",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT65",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "redeemable_credits(): only earned credits, never above the balance",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT66",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "every reward has a name, a positive cost and a description",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT67",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "the minimum balance to ask for a lesson is the cost of one hour",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "UT68",
+            "suite": "Unit: credits (includes\/credits.php)",
+            "desc": "assistant intents: \"how do credits work\" = faq_credits, \"my credits\" = my_stats",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        }
+    ]
+}

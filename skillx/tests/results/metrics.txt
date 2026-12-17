@@ -1,0 +1,74 @@
+PHP file                       code   comm  stmts   fns    CC  Volume     MI
+admin/exchanges.php              56      0     20     0    12    1969   37.2
+admin/index.php                  99      0     31     1    15    4028   29.2
+admin/reports.php                61      0     28     0    19    2976   34.2
+admin/skills.php                 87      0     31     0    19    3235   30.6
+admin/users.php                  77      0     35     0    22    3622   31.0
+api.php                          50      7     31     3    14    3465   36.3
+assistant.php                    18      5     15     2     7    1486   49.5
+board.php                       114      5     47     0    37    5890   23.8
+browse.php                       89      0     41     0    37    5220   26.5
+config/ai.php                     3      8      3     0     2     103   75.2
+config/db.php                    21      3      8     0     3     650   51.1
+dashboard.php                   144      2     42     1    24    5952   23.3
+includes/ai.php                 269     46    126    32    81   25732    5.2
+includes/auth_aside.php          18      1      2     0     2     329   54.7
+includes/footer.php              35      0      5     0     7     630   45.8
+includes/functions.php          296     28    153    43    59   21977    7.8
+includes/header.php             114      0     18     1    18    4488   27.1
+includes/icons.php               56      1      1     0     1    1503   39.5 (generated)
+includes/knowledge.php           51      7      3     0     1    7391   35.5
+includes/matching.php            37      9     24     2    10    2409   40.8
+index.php                        82      1     14     0     8    1886   34.2
+leaderboard.php                  59      1     19     0    11    2265   36.4
+login.php                        48      0     22     0    11    1519   39.6
+logout.php                        5      0      5     0     1     115   70.2
+matches.php                      67      0     24     2    22    3309   32.6
+messages.php                     86      2     38     1    30    5141   27.8
+notifications.php                43      1     21     1    13    1929   39.6
+planner.php                      93      6     45     2    28    5683   27.0
+profile.php                     243      1     94     1    88   15371    6.8
+register.php                     79      0     38     0    26    3586   30.2
+request.php                      76      0     38     0    21    4515   30.6
+requests.php                    171      7     72     1    51    9681   16.5
+saved.php                        40      0     12     0     4    1184   43.0
+sessions.php                    230      4     89     2    67   13974   10.4
+skills.php                      127      1     50     1    37    5762   22.8
+
+Language totals
+  php  files  35  physical  3560  blank  270  comment  146  code  3144
+  css  files   1  physical   782  blank   44  comment   33  code   705
+  js   files   1  physical   321  blank   21  comment   22  code   278
+  sql  files   1  physical   345  blank   30  comment   55  code   260
+
+Most complex functions
+  CC  16  MI  45.9  find_skills_in_text()      includes/ai.php           24 lines  moderate risk
+  CC  15  MI  47.1  detect_intent()            includes/ai.php           19 lines  moderate risk
+  CC  10  MI  39.6  generate_plan()            includes/ai.php           42 lines  low risk
+  CC   9  MI  47.5  gemini_ask()               includes/ai.php           22 lines  low risk
+  CC   9  MI  40.3  find_matches()             includes/matching.php     40 lines  low risk
+  CC   8  MI  53.9  level_info()               includes/functions.php    14 lines  low risk
+  CC   7  MI  63.1  verify_csrf()              includes/functions.php     7 lines  low risk
+  CC   7  MI  58.7  day_chips()                includes/functions.php     9 lines  low risk
+  CC   6  MI  59.7  ai_teacher_line()          includes/ai.php            8 lines  low risk
+  CC   6  MI  54.2  ai_matches()               includes/ai.php           12 lines  low risk
+
+Totals
+  php_files              34
+  php_code_loc           3088
+  php_comment_loc        145
+  statements             1244
+  functions              64
+  cc_total               807
+  cc_avg_per_file        23.7
+  cc_avg_per_function    3.2
+  mi_avg                 33.3
+  mi_avg_per_function    66
+  functions_mi_below_20  0
+  functions_cc_over_10   2
+  halstead_volume        177472
+  halstead_effort        8398804
+  halstead_bugs          59.2
+  comment_ratio          4.5
+  all_code_loc           4387
+  kloc                   4.39

@@ -1,0 +1,343 @@
+{
+    "run_at": "2026-10-28T16:37:16+05:30",
+    "php": "8.3.6",
+    "seconds": 0.036,
+    "results": [
+        {
+            "id": "IT01",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "find_matches(Garv) ranks two-way matches first (Priya, Rohan)",
+            "status": "PASS",
+            "ms": 0.6,
+            "message": ""
+        },
+        {
+            "id": "IT02",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "find_matches() reports shared free days (Garv and Priya: Wed, Sat)",
+            "status": "PASS",
+            "ms": 0.9,
+            "message": ""
+        },
+        {
+            "id": "IT03",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "find_matches() never returns blocked students",
+            "status": "PASS",
+            "ms": 1.2,
+            "message": ""
+        },
+        {
+            "id": "IT04",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "find_matches() for a student with no skills is empty",
+            "status": "PASS",
+            "ms": 0.7,
+            "message": ""
+        },
+        {
+            "id": "IT05",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "user_points(Ananya) = 2 swaps x50 + 4 sessions x20 + 9 stars x10 = 270",
+            "status": "PASS",
+            "ms": 0.4,
+            "message": ""
+        },
+        {
+            "id": "IT06",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "user_points(Garv) = 0 with no completed activity",
+            "status": "PASS",
+            "ms": 0.4,
+            "message": ""
+        },
+        {
+            "id": "IT07",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "user_rating(Ananya) = 4.5 from 2 reviews",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT08",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "reliability(Arnav) = 2 done \/ (2 done + 1 missed) = 67%",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT09",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "reliability() is null for a student with no past sessions",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT10",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "profile_completeness(Garv) = 83% and the first missing item is the photo",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT11",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "endorsement_counts(Ananya) = 1 endorsement for Web Development",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT12",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "notify() adds an unread notification",
+            "status": "PASS",
+            "ms": 0.8,
+            "message": ""
+        },
+        {
+            "id": "IT13",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "pending_requests_count(Garv) = 2 (Priya swap, Kabir credit lesson)",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT14",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "foreign keys cascade: deleting a student removes their skills and requests",
+            "status": "PASS",
+            "ms": 3.5,
+            "message": ""
+        },
+        {
+            "id": "IT15",
+            "suite": "Integration: matching, points, reliability (PHP + MySQL)",
+            "desc": "unique constraint stops the same review being saved twice",
+            "status": "PASS",
+            "ms": 0.4,
+            "message": ""
+        },
+        {
+            "id": "IT16",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: \"who can teach me python\" names Arnav and links a swap request",
+            "status": "PASS",
+            "ms": 1.6,
+            "message": ""
+        },
+        {
+            "id": "IT17",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: answers include shared free days",
+            "status": "PASS",
+            "ms": 0.6,
+            "message": ""
+        },
+        {
+            "id": "IT18",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: skill nobody teaches points to the Help board",
+            "status": "PASS",
+            "ms": 0.5,
+            "message": ""
+        },
+        {
+            "id": "IT19",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: \"teach me origami\" (unknown skill) asks which skill",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "IT20",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: next session lists Rohan",
+            "status": "PASS",
+            "ms": 0.6,
+            "message": ""
+        },
+        {
+            "id": "IT21",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: pending requests lists Priya",
+            "status": "PASS",
+            "ms": 0.5,
+            "message": ""
+        },
+        {
+            "id": "IT22",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: suggest a swap returns two-way partners",
+            "status": "PASS",
+            "ms": 0.7,
+            "message": ""
+        },
+        {
+            "id": "IT23",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: trending lists French as most wanted",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "IT24",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: my points reports Newcomer for Garv",
+            "status": "PASS",
+            "ms": 1,
+            "message": ""
+        },
+        {
+            "id": "IT25",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: unknown question with no API key falls back politely",
+            "status": "PASS",
+            "ms": 0.8,
+            "message": ""
+        },
+        {
+            "id": "IT26",
+            "suite": "Integration: AI assistant answers from live data",
+            "desc": "assistant: SQL injection text is treated as plain text",
+            "status": "PASS",
+            "ms": 0.7,
+            "message": ""
+        },
+        {
+            "id": "IT27",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "seed data: Rohan has 40 (earned 10), Ishaan 5 with 15 held",
+            "status": "PASS",
+            "ms": 0.5,
+            "message": ""
+        },
+        {
+            "id": "IT28",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "ledger integrity: every student's balance equals the sum of their transactions",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT29",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "booking a lesson the learner cannot afford holds nothing (minimum before a session)",
+            "status": "PASS",
+            "ms": 1.5,
+            "message": ""
+        },
+        {
+            "id": "IT30",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "with enough credits the cost is held at booking",
+            "status": "PASS",
+            "ms": 2.4,
+            "message": ""
+        },
+        {
+            "id": "IT31",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "holding the same lesson twice is refused",
+            "status": "PASS",
+            "ms": 0.2,
+            "message": ""
+        },
+        {
+            "id": "IT32",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "check-in pays the tutor exactly once",
+            "status": "PASS",
+            "ms": 1.5,
+            "message": ""
+        },
+        {
+            "id": "IT33",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "a paid lesson cannot then be refunded",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "IT34",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "cancelling a held lesson refunds the learner exactly once",
+            "status": "PASS",
+            "ms": 2.6,
+            "message": ""
+        },
+        {
+            "id": "IT35",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "credit_move() never lets a balance go below zero",
+            "status": "PASS",
+            "ms": 0.3,
+            "message": ""
+        },
+        {
+            "id": "IT36",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "swap sessions are never charged or paid",
+            "status": "PASS",
+            "ms": 0.4,
+            "message": ""
+        },
+        {
+            "id": "IT37",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "only earned credits can be redeemed: Ishaan (no teaching) is refused",
+            "status": "PASS",
+            "ms": 0.4,
+            "message": ""
+        },
+        {
+            "id": "IT38",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "Rohan redeems a certificate (40): credits taken, request pending",
+            "status": "PASS",
+            "ms": 3.4,
+            "message": ""
+        },
+        {
+            "id": "IT39",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "admin rejects the reward: credits come back, and it cannot be decided twice",
+            "status": "PASS",
+            "ms": 1.8,
+            "message": ""
+        },
+        {
+            "id": "IT40",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "an unknown reward is refused",
+            "status": "PASS",
+            "ms": 0,
+            "message": ""
+        },
+        {
+            "id": "IT41",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "ledger integrity still holds after every test above",
+            "status": "PASS",
+            "ms": 0.1,
+            "message": ""
+        },
+        {
+            "id": "IT42",
+            "suite": "Integration: credits (hold, pay, refund, redeem)",
+            "desc": "assistant: \"my credits\" reports the balance and links to Credits",
+            "status": "PASS",
+            "ms": 1.1,
+            "message": ""
+        }
+    ]
+}

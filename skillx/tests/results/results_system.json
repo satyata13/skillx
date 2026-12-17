@@ -1,0 +1,543 @@
+{
+    "run_at": "2026-10-28T16:37:40+05:30",
+    "php": "8.3.6",
+    "seconds": 2.105,
+    "results": [
+        {
+            "id": "ST01",
+            "suite": "System: authentication and registration",
+            "desc": "landing page loads (200) and shows the product name",
+            "status": "PASS",
+            "ms": 3.3,
+            "message": ""
+        },
+        {
+            "id": "ST02",
+            "suite": "System: authentication and registration",
+            "desc": "protected page redirects a logged-out visitor to login",
+            "status": "PASS",
+            "ms": 1.1,
+            "message": ""
+        },
+        {
+            "id": "ST03",
+            "suite": "System: authentication and registration",
+            "desc": "registration rejects short name, bad email and mismatched passwords",
+            "status": "PASS",
+            "ms": 3.4,
+            "message": ""
+        },
+        {
+            "id": "ST04",
+            "suite": "System: authentication and registration",
+            "desc": "registration with valid data creates the account and opens My skills",
+            "status": "PASS",
+            "ms": 57.3,
+            "message": ""
+        },
+        {
+            "id": "ST05",
+            "suite": "System: authentication and registration",
+            "desc": "registering the same email twice is refused",
+            "status": "PASS",
+            "ms": 4.7,
+            "message": ""
+        },
+        {
+            "id": "ST06",
+            "suite": "System: authentication and registration",
+            "desc": "login with a wrong password fails with a clear message",
+            "status": "PASS",
+            "ms": 52.2,
+            "message": ""
+        },
+        {
+            "id": "ST07",
+            "suite": "System: authentication and registration",
+            "desc": "login gives a new session id (session fixation protection)",
+            "status": "PASS",
+            "ms": 116.5,
+            "message": ""
+        },
+        {
+            "id": "ST08",
+            "suite": "System: skills and profile",
+            "desc": "A adds Guitar (teach) and Excel (learn); B adds the opposite",
+            "status": "PASS",
+            "ms": 40.8,
+            "message": ""
+        },
+        {
+            "id": "ST09",
+            "suite": "System: skills and profile",
+            "desc": "adding a skill as both teach and learn is refused",
+            "status": "PASS",
+            "ms": 7.6,
+            "message": ""
+        },
+        {
+            "id": "ST10",
+            "suite": "System: skills and profile",
+            "desc": "a skill missing from the catalog can be created by a student",
+            "status": "PASS",
+            "ms": 7.9,
+            "message": ""
+        },
+        {
+            "id": "ST11",
+            "suite": "System: skills and profile",
+            "desc": "profile saves availability days and a LinkedIn link",
+            "status": "PASS",
+            "ms": 25.2,
+            "message": ""
+        },
+        {
+            "id": "ST12",
+            "suite": "System: skills and profile",
+            "desc": "a LinkedIn field pointing to another site is rejected",
+            "status": "PASS",
+            "ms": 8.6,
+            "message": ""
+        },
+        {
+            "id": "ST13",
+            "suite": "System: skills and profile",
+            "desc": "a real PNG photo uploads and appears on the profile",
+            "status": "PASS",
+            "ms": 13.4,
+            "message": ""
+        },
+        {
+            "id": "ST14",
+            "suite": "System: skills and profile",
+            "desc": "a PHP script disguised as .png is rejected",
+            "status": "PASS",
+            "ms": 8.8,
+            "message": ""
+        },
+        {
+            "id": "ST15",
+            "suite": "System: skills and profile",
+            "desc": "a photo over 2 MB is rejected",
+            "status": "PASS",
+            "ms": 1106,
+            "message": ""
+        },
+        {
+            "id": "ST16",
+            "suite": "System: matching, requests and notifications",
+            "desc": "B shows up in A's matches as a two-way match, free on Sat",
+            "status": "PASS",
+            "ms": 3.2,
+            "message": ""
+        },
+        {
+            "id": "ST17",
+            "suite": "System: matching, requests and notifications",
+            "desc": "A sends B a swap request (Guitar for Excel)",
+            "status": "PASS",
+            "ms": 14.3,
+            "message": ""
+        },
+        {
+            "id": "ST18",
+            "suite": "System: matching, requests and notifications",
+            "desc": "the same open request cannot be sent twice",
+            "status": "PASS",
+            "ms": 6.2,
+            "message": ""
+        },
+        {
+            "id": "ST19",
+            "suite": "System: matching, requests and notifications",
+            "desc": "B is notified about the request",
+            "status": "PASS",
+            "ms": 2.5,
+            "message": ""
+        },
+        {
+            "id": "ST20",
+            "suite": "System: matching, requests and notifications",
+            "desc": "A cannot accept their own request (authorisation check)",
+            "status": "PASS",
+            "ms": 11.9,
+            "message": ""
+        },
+        {
+            "id": "ST21",
+            "suite": "System: matching, requests and notifications",
+            "desc": "B accepts and is taken to booking; A is notified",
+            "status": "PASS",
+            "ms": 16.7,
+            "message": ""
+        },
+        {
+            "id": "ST22",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "A books a session; A sees the 4-digit check-in code",
+            "status": "PASS",
+            "ms": 17.4,
+            "message": ""
+        },
+        {
+            "id": "ST23",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "booking an overlapping slot is refused (clash detection)",
+            "status": "PASS",
+            "ms": 8.8,
+            "message": ""
+        },
+        {
+            "id": "ST24",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "booking a time in the past is refused",
+            "status": "PASS",
+            "ms": 7.4,
+            "message": ""
+        },
+        {
+            "id": "ST25",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "online session with a non-URL location is refused",
+            "status": "PASS",
+            "ms": 7.6,
+            "message": ""
+        },
+        {
+            "id": "ST26",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "the booker cannot check in to their own session",
+            "status": "PASS",
+            "ms": 8.5,
+            "message": ""
+        },
+        {
+            "id": "ST26b",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "check-in to a session that does not exist gets its own message",
+            "status": "PASS",
+            "ms": 8.1,
+            "message": ""
+        },
+        {
+            "id": "ST27",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "check-in is refused more than 30 minutes before the start",
+            "status": "PASS",
+            "ms": 8.7,
+            "message": ""
+        },
+        {
+            "id": "ST28",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "session planner builds a 4-session plan for the accepted swap",
+            "status": "PASS",
+            "ms": 4.6,
+            "message": ""
+        },
+        {
+            "id": "ST29",
+            "suite": "System: sessions, check-in codes and planner",
+            "desc": "another student cannot open the planner for someone else's swap",
+            "status": "PASS",
+            "ms": 58.8,
+            "message": ""
+        },
+        {
+            "id": "ST30",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "A marks the swap complete",
+            "status": "PASS",
+            "ms": 10.8,
+            "message": ""
+        },
+        {
+            "id": "ST31",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "B reviews A with 5 stars and endorses Guitar; A's profile shows it verified",
+            "status": "PASS",
+            "ms": 18.4,
+            "message": ""
+        },
+        {
+            "id": "ST32",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "a second review of the same swap is refused",
+            "status": "PASS",
+            "ms": 6.5,
+            "message": ""
+        },
+        {
+            "id": "ST33",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "Help board post notifies students who teach that skill",
+            "status": "PASS",
+            "ms": 11.6,
+            "message": ""
+        },
+        {
+            "id": "ST34",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "chat: A sends a message and B receives it through polling",
+            "status": "PASS",
+            "ms": 8.6,
+            "message": ""
+        },
+        {
+            "id": "ST35",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "bookmark API toggles a saved student on and off",
+            "status": "PASS",
+            "ms": 12,
+            "message": ""
+        },
+        {
+            "id": "ST36",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "live search API finds a skill as you type",
+            "status": "PASS",
+            "ms": 1.5,
+            "message": ""
+        },
+        {
+            "id": "ST37",
+            "suite": "System: completion, reviews, endorsements, board, chat, API",
+            "desc": "assistant API answers \"who can teach me excel\" with Test Bravo",
+            "status": "PASS",
+            "ms": 7.4,
+            "message": ""
+        },
+        {
+            "id": "ST38",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "POST without a CSRF token is rejected with 403",
+            "status": "PASS",
+            "ms": 1.2,
+            "message": ""
+        },
+        {
+            "id": "ST39",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "SQL injection in login (\"' OR '1'='1\") does not log in",
+            "status": "PASS",
+            "ms": 3,
+            "message": ""
+        },
+        {
+            "id": "ST40",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "SQL injection in the browse search returns a normal page, no SQL error",
+            "status": "PASS",
+            "ms": 3,
+            "message": ""
+        },
+        {
+            "id": "ST41",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "reflected XSS: script in the search box is escaped",
+            "status": "PASS",
+            "ms": 2.8,
+            "message": ""
+        },
+        {
+            "id": "ST42",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "stored XSS: script in a bio is escaped on the profile",
+            "status": "PASS",
+            "ms": 14.3,
+            "message": ""
+        },
+        {
+            "id": "ST43",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "a student is redirected away from admin pages",
+            "status": "PASS",
+            "ms": 1.2,
+            "message": ""
+        },
+        {
+            "id": "ST44",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "JSON APIs return 401 when logged out",
+            "status": "PASS",
+            "ms": 1,
+            "message": ""
+        },
+        {
+            "id": "ST45",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "assistant refuses messages over 500 characters",
+            "status": "PASS",
+            "ms": 5.4,
+            "message": ""
+        },
+        {
+            "id": "ST46",
+            "suite": "System: security (OWASP-style probes)",
+            "desc": "passwords are never shown in page source",
+            "status": "PASS",
+            "ms": 6.8,
+            "message": ""
+        },
+        {
+            "id": "ST56",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "a new student starts with 30 welcome credits, shown in the ledger",
+            "status": "PASS",
+            "ms": 2.8,
+            "message": ""
+        },
+        {
+            "id": "ST57",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "A asks B for an Excel lesson paid in credits, with no skill offered back",
+            "status": "PASS",
+            "ms": 29.1,
+            "message": ""
+        },
+        {
+            "id": "ST58",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "a lesson costing more than the learner has cannot be booked (240 min = 40 > 30)",
+            "status": "PASS",
+            "ms": 12.5,
+            "message": ""
+        },
+        {
+            "id": "ST59",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "booking a 60-minute lesson holds 10 credits from the learner",
+            "status": "FAIL",
+            "ms": 23.1,
+            "message": "code or session id not found"
+        },
+        {
+            "id": "ST60",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "the tutor cannot mark a paid lesson done without the learner",
+            "status": "PASS",
+            "ms": 9.4,
+            "message": ""
+        },
+        {
+            "id": "ST61",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "tutor checks in with the learner's code and is paid 10 credits",
+            "status": "FAIL",
+            "ms": 8.2,
+            "message": "expected to find '10 credits went to the tutor' in 'That code is not right. Ask your partner for the 4-digit code on their Sessions page.'"
+        },
+        {
+            "id": "ST62",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "cancelling a booked lesson gives the credits back",
+            "status": "PASS",
+            "ms": 33.8,
+            "message": ""
+        },
+        {
+            "id": "ST63",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "with less than 10 credits a student cannot ask for a credit lesson",
+            "status": "PASS",
+            "ms": 77.4,
+            "message": ""
+        },
+        {
+            "id": "ST64",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "admin can give credits but cannot take more than a student has",
+            "status": "PASS",
+            "ms": 19.5,
+            "message": ""
+        },
+        {
+            "id": "ST65",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "welcome and admin credits cannot be redeemed for rewards",
+            "status": "PASS",
+            "ms": 8.7,
+            "message": ""
+        },
+        {
+            "id": "ST66",
+            "suite": "System: credits (learn without a swap)",
+            "desc": "admin credits page shows the economy and recent activity",
+            "status": "FAIL",
+            "ms": 2.7,
+            "message": "expected to find 'Taught Excel' in '<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Credits'"
+        },
+        {
+            "id": "ST47",
+            "suite": "System: admin and moderation",
+            "desc": "A reports B; the report appears in the admin queue",
+            "status": "ERROR",
+            "ms": 13.2,
+            "message": "RuntimeException: No CSRF token on login.php @ system_tests.php:38"
+        },
+        {
+            "id": "ST48",
+            "suite": "System: admin and moderation",
+            "desc": "admin blocks B from the report; B is signed out on the next request",
+            "status": "PASS",
+            "ms": 12.1,
+            "message": ""
+        },
+        {
+            "id": "ST49",
+            "suite": "System: admin and moderation",
+            "desc": "admin overview shows assistant analytics",
+            "status": "PASS",
+            "ms": 2.7,
+            "message": ""
+        },
+        {
+            "id": "ST50",
+            "suite": "System: admin and moderation",
+            "desc": "leaderboard ranks Ananya (270 pts) and lists most-wanted skills",
+            "status": "PASS",
+            "ms": 4,
+            "message": ""
+        },
+        {
+            "id": "ST51",
+            "suite": "System: admin and moderation",
+            "desc": "notifications page lists alerts and marks them all as read",
+            "status": "PASS",
+            "ms": 7.4,
+            "message": ""
+        },
+        {
+            "id": "ST52",
+            "suite": "System: admin and moderation",
+            "desc": "saved page shows a bookmarked student",
+            "status": "PASS",
+            "ms": 17.2,
+            "message": ""
+        },
+        {
+            "id": "ST53",
+            "suite": "System: admin and moderation",
+            "desc": "admin adds, renames and deletes a catalog skill; duplicates are refused",
+            "status": "PASS",
+            "ms": 40.5,
+            "message": ""
+        },
+        {
+            "id": "ST54",
+            "suite": "System: admin and moderation",
+            "desc": "admin exchange list filters by status and offers CSV export",
+            "status": "PASS",
+            "ms": 1.8,
+            "message": ""
+        },
+        {
+            "id": "ST55",
+            "suite": "System: admin and moderation",
+            "desc": "admin deletes both test students (cleanup) and they disappear",
+            "status": "PASS",
+            "ms": 19.7,
+            "message": ""
+        }
+    ]
+}

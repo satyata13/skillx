@@ -1,0 +1,215 @@
+{
+    "total": 91.6,
+    "files": [
+        {
+            "file": "admin\/exchanges.php",
+            "exec": 39,
+            "hit": 34,
+            "pct": 87.2
+        },
+        {
+            "file": "admin\/index.php",
+            "exec": 59,
+            "hit": 59,
+            "pct": 100
+        },
+        {
+            "file": "admin\/reports.php",
+            "exec": 49,
+            "hit": 42,
+            "pct": 85.7
+        },
+        {
+            "file": "admin\/skills.php",
+            "exec": 52,
+            "hit": 47,
+            "pct": 90.4
+        },
+        {
+            "file": "admin\/users.php",
+            "exec": 53,
+            "hit": 48,
+            "pct": 90.6
+        },
+        {
+            "file": "api.php",
+            "exec": 46,
+            "hit": 39,
+            "pct": 84.8
+        },
+        {
+            "file": "assistant.php",
+            "exec": 18,
+            "hit": 17,
+            "pct": 94.4
+        },
+        {
+            "file": "board.php",
+            "exec": 75,
+            "hit": 68,
+            "pct": 90.7
+        },
+        {
+            "file": "browse.php",
+            "exec": 64,
+            "hit": 64,
+            "pct": 100
+        },
+        {
+            "file": "config\/ai.php",
+            "exec": 4,
+            "hit": 4,
+            "pct": 100
+        },
+        {
+            "file": "config\/db.php",
+            "exec": 15,
+            "hit": 13,
+            "pct": 86.7
+        },
+        {
+            "file": "dashboard.php",
+            "exec": 91,
+            "hit": 90,
+            "pct": 98.9
+        },
+        {
+            "file": "includes\/ai.php",
+            "exec": 170,
+            "hit": 139,
+            "pct": 81.8
+        },
+        {
+            "file": "includes\/auth_aside.php",
+            "exec": 10,
+            "hit": 10,
+            "pct": 100
+        },
+        {
+            "file": "includes\/footer.php",
+            "exec": 18,
+            "hit": 18,
+            "pct": 100
+        },
+        {
+            "file": "includes\/functions.php",
+            "exec": 189,
+            "hit": 186,
+            "pct": 98.4
+        },
+        {
+            "file": "includes\/header.php",
+            "exec": 72,
+            "hit": 72,
+            "pct": 100
+        },
+        {
+            "file": "includes\/icons.php",
+            "exec": 1,
+            "hit": 1,
+            "pct": 100
+        },
+        {
+            "file": "includes\/knowledge.php",
+            "exec": 4,
+            "hit": 4,
+            "pct": 100
+        },
+        {
+            "file": "includes\/matching.php",
+            "exec": 28,
+            "hit": 28,
+            "pct": 100
+        },
+        {
+            "file": "index.php",
+            "exec": 40,
+            "hit": 39,
+            "pct": 97.5
+        },
+        {
+            "file": "leaderboard.php",
+            "exec": 35,
+            "hit": 35,
+            "pct": 100
+        },
+        {
+            "file": "login.php",
+            "exec": 32,
+            "hit": 31,
+            "pct": 96.9
+        },
+        {
+            "file": "logout.php",
+            "exec": 6,
+            "hit": 5,
+            "pct": 83.3
+        },
+        {
+            "file": "matches.php",
+            "exec": 44,
+            "hit": 42,
+            "pct": 95.5
+        },
+        {
+            "file": "messages.php",
+            "exec": 62,
+            "hit": 54,
+            "pct": 87.1
+        },
+        {
+            "file": "notifications.php",
+            "exec": 35,
+            "hit": 27,
+            "pct": 77.1
+        },
+        {
+            "file": "planner.php",
+            "exec": 68,
+            "hit": 63,
+            "pct": 92.6
+        },
+        {
+            "file": "profile.php",
+            "exec": 156,
+            "hit": 145,
+            "pct": 92.9
+        },
+        {
+            "file": "register.php",
+            "exec": 52,
+            "hit": 52,
+            "pct": 100
+        },
+        {
+            "file": "request.php",
+            "exec": 54,
+            "hit": 51,
+            "pct": 94.4
+        },
+        {
+            "file": "requests.php",
+            "exec": 122,
+            "hit": 108,
+            "pct": 88.5
+        },
+        {
+            "file": "saved.php",
+            "exec": 26,
+            "hit": 25,
+            "pct": 96.2
+        },
+        {
+            "file": "sessions.php",
+            "exec": 150,
+            "hit": 118,
+            "pct": 78.7
+        },
+        {
+            "file": "skills.php",
+            "exec": 79,
+            "hit": 71,
+            "pct": 89.9
+        }
+    ]
+}
